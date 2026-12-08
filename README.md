@@ -28,3 +28,9 @@ These category codes standardize how items are grouped across systems. Use them 
 - CSV: `insw_Reff_Source/reff_ceisa40_itemCategory.csv`
 
 ---
+
+## 4) INSW DocsPabean Code
+
+- CSV: `insw_DocsPabean_code/reff_insw_DocsPabean-Code.csv`
+
+---
